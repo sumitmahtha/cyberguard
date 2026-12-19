@@ -1,0 +1,17 @@
+{
+	"venvPath": "cyberguard-backend",
+	"venv": ".venv",
+	"executionEnvironments": [
+		{
+			"root": "cyberguard-backend",
+			"extraPaths": ["cyberguard-backend"]
+		},
+		{
+			"root": "ecommerce-backend",
+			"extraPaths": [
+				"ecommerce-backend",
+				"ecommerce-backend/.venv/Lib/site-packages"
+			]
+		}
+	]
+}
